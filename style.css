@@ -1,0 +1,4 @@
+body { margin: 0; font-family: sans-serif; }
+#toolbar { background: #f5f5f5; padding: 8px; display: flex; align-items: center; gap: 8px; }
+#canvas { display: block; width: 100vw; height: 90vh; border: 1px solid #ccc; cursor: crosshair; }
+#users { margin-left: auto; font-size: 0.9em; }
